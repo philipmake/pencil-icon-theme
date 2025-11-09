@@ -1,0 +1,10 @@
+{
+  "iconDefinitions": {
+    "_pencil": {
+      "iconPath": "./icons/pencil-icon.svg"
+    }
+  },
+  "fileExtensions": {
+    "pcl": "_pencil"
+  }
+}

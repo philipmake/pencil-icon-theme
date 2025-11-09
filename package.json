@@ -1,0 +1,27 @@
+{
+  "name": "pencil-icon-theme",
+  "displayName": "Pencil Icon Theme",
+  "description": "Icon theme for Pencil files",
+  "version": "0.0.1",
+  "license": "MIT",
+  "publisher": "philipg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/philipmake/pencil-lang"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "iconThemes": [
+      {
+        "id": "pencil-icons",
+        "label": "Pencil Icon Theme",
+        "path": "./pencil-icon-theme.json"
+      }
+    ]
+  }
+}
